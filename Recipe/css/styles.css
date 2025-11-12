@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f8f9fa;
+}
+
+.Header {
+  background: rgb(180, 52, 52);
+  padding: 12px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.Header .nav-link {
+  color: #fff;
+  font-weight: 500;
+  margin-left: 18px;
+  transition: all 0.3s ease-in-out; 
+}
+
+.Header .nav-link:hover,
+.Header .nav-link.active {
+  color: #ffe5e5;
+  transform: translateY(-3px);
+  text-decoration: underline;
+}
+
+.navbar-brand {
+  font-size: 26px;
+  letter-spacing: 1px;
+  transition: all .3s ease-in-out;
+}
+
+.navbar-brand:hover {
+  transform: scale(1.1);
+}
+
+.searchBox {
+  width: 130px;
+  border-radius: 25px;
+  font-size: 14px;
+  padding: 5px 10px;
+  opacity: 0.7;
+  transition: box-shadow .3s ease-in-out;
+}
+
+.searchBox:disabled {
+  background-color: #ffffff;
+  /* cursor: not-allowed; */
+}
+
+.searchBox:hover {
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+/* Card */
+.card {
+  border: none;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: 0.3s;
+  background: #fff;
+}
+
+.card img {
+  height: 300px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Modal */
+.modal-content {
+  border-radius: 18px;
+  padding: 5px;
+}
+
+.modal-header {
+  background: rgb(180, 52, 52);
+  color: #fff;
+  border-radius: 16px 16px 0 0;
+}
+
+#modalImage {
+  width: 50%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+#modalIngredients li,
+#modalInstructions li {
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
